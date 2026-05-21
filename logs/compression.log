@@ -1,0 +1,4 @@
+2025-12-13 20:55:56,143 - INFO - Starting multi-file compression...
+2025-12-13 20:55:56,147 - INFO - Read file: C:/Users/hp/Downloads/Cyber Security/Kioptix Level 1/Kioptix Level 1/Kioptix Level 1.nvram (8684 bytes)
+2025-12-13 20:55:59,620 - INFO - Huffman tree saved to archive/multi_file_huffman_tree.png
+2025-12-13 20:55:59,668 - INFO - Compression ratio: 2.71:1
